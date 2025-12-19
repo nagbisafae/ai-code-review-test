@@ -45,4 +45,22 @@ public class BadCode {
     
     // Public field (bad encapsulation)
     public String sensitiveData;
+
+     // New bad code - missing null checks
+    public String processUser(String name) {
+        return name.toUpperCase(); // Will crash if name is null!
+    }
+    
+    // Another issue - hardcoded path
+    public void saveToFile(String data) {
+        String path = "C:\\hardcoded\\path\\data.txt";
+        System.out.println("Saving to: " + path);
+    }
+    
+    // Thread safety issue
+    public static int counter = 0; // Not thread-safe!
+    
+    public void incrementCounter() {
+        counter++; // Race condition!
+    }
 }
