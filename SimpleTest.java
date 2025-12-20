@@ -1,5 +1,6 @@
 public class SimpleTest {
     // Test
+    // Testing bot account
     // Issue 1: Hardcoded secret
     private String password = "admin123";
     
