@@ -1,5 +1,5 @@
 public class SimpleTest {
-    
+    // Test
     // Issue 1: Hardcoded secret
     private String password = "admin123";
     
